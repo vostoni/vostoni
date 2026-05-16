@@ -1,16 +1,21 @@
-## Hi there 👋
+# Vincenzo Ostoni
 
-<!--
-**vostoni/vostoni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Solution Architect | Full Stack Developer | Technical Consultant
 
-Here are some ideas to get you started:
+Lavoro principalmente su progetti privati e prodotti SaaS propri.
+I repository pubblici sono limitati per scelta — i progetti principali 
+sono in produzione su domini dedicati.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Progetti live
+
+- [LidoApp](https://lidoapp.it) — SaaS ordini da spiaggia via QR code
+- [OrderBar](https://orderbar.it) — SaaS ordini da tavolo per bar
+- Stabilio — Gestione condominiale multi-tenant
+
+## Stack principale
+
+React · TypeScript · Node.js · PostgreSQL · Supabase · Stripe · Vercel
+
+## Contatti
+
+vincenzo.ostoni@gmail.com
